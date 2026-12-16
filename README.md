@@ -48,7 +48,7 @@ My work focuses on understanding the foundations of AI and applying them to prac
 
 > My goal is to become an AI Engineer capable of developing reliable, scalable, and impactful intelligent systems.
 
----
+--- 
 
 ## 🔬 Areas of Interest
 
