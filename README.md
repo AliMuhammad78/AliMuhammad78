@@ -35,7 +35,7 @@ Building intelligent software by combining artificial intelligence, mathematics,
 ## 👨‍💻 About Me
 
 I am a final-year **BS Computer Science student at the University of Gujrat, Pakistan**, with a strong interest in Artificial Intelligence, Machine Learning, Deep Learning, and intelligent software development.
-
+  
 My work focuses on understanding the foundations of AI and applying them to practical problems. I enjoy building end-to-end applications that combine machine learning models, backend systems, data processing, and interactive user interfaces.
 
 - Strong foundation in Python, mathematics, and computer science.
