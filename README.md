@@ -25,7 +25,7 @@ Building intelligent software by combining artificial intelligence, mathematics,
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
-
+ 
 <img src="https://komarev.com/ghpvc/?username=AliMuhammad78&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile Views"/>
 
 </div>
