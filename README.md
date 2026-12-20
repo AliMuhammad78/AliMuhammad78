@@ -18,7 +18,7 @@ Building intelligent software by combining artificial intelligence, mathematics,
   <a href="mailto:alisaagar86@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.youtube.com/@TechyBits20121">
+  <a href="https://www.youtube.com/@TechyBits20121"> 
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
   <a href="https://www.instagram.com/alisaagar6453/">
