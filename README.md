@@ -6,7 +6,7 @@
 <a href="https://github.com/AliMuhammad78">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Deep+Learning+%26+Computer+Vision;Generative+AI+%26+Large+Language+Models;Building+Intelligent+Software+Systems;Learning.+Building.+Improving." alt="Typing SVG"/>
 </a>
-  
+   
 ### Final Year Computer Science Student | Python Developer | Aspiring AI/ML Engineer
 
 Building intelligent software by combining artificial intelligence, mathematics, and software engineering to solve real-world problems.
