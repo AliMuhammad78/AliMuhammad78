@@ -10,7 +10,7 @@
 ### Final Year Computer Science Student | Python Developer | Aspiring AI/ML Engineer
 
 Building intelligent software by combining artificial intelligence, mathematics, and software engineering to solve real-world problems.
-
+  
 <p>       
   <a href="https://linkedin.com/in/muhammad-ali-saagar-91294a290">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
