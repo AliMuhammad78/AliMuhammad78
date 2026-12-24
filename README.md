@@ -3,7 +3,7 @@
           
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B70,100:2563EB&height=220&section=header&text=Muhammad%20Ali&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20AI%20%2F%20ML%20Engineer&descSize=19&descAlignY=60" width="100%" alt="Muhammad Ali"/>
           
-<a   href="https://github.com/AliMuhammad78">
+<a     href="https://github.com/AliMuhammad78">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Deep+Learning+%26+Computer+Vision;Generative+AI+%26+Large+Language+Models;Building+Intelligent+Software+Systems;Learning.+Building.+Improving." alt="Typing SVG"/>
 </a>
    
