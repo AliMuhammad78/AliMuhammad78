@@ -1,6 +1,6 @@
 
 <div align="center">       
-            
+              
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B70,100:2563EB&height=220&section=header&text=Muhammad%20Ali&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20AI%20%2F%20ML%20Engineer&descSize=19&descAlignY=60" width="100%" alt="Muhammad Ali"/>
             
 <a     href="https://github.com/AliMuhammad78">
