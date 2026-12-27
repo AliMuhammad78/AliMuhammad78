@@ -141,7 +141,7 @@ Machine learning-powered resume analysis system designed to assist candidate scr
 - Resume classification
 - Candidate evaluation
 - Prediction confidence
-- Missing skill identification
+- Missing skill identification  
 
 **Technologies**
 
