@@ -30,7 +30,7 @@ Building intelligent software by combining artificial intelligence, mathematics,
 
 </div>
 
----
+---   
 
 ## 👨‍💻 About Me
 
