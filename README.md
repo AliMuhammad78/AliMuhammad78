@@ -106,7 +106,7 @@ Computer vision-based visitor tracking and people-counting system for retail env
 **Technologies**
 
 `Python` `YOLO` `PyTorch` `OpenCV` `BoT-SORT`
-
+   
 </td>
 </tr>
 
